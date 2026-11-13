@@ -58,4 +58,6 @@ layout: default
 \- No changes
 
 [VGMC 20 Songs](./src/vgmc20/noms.html) \
-\- User highlighting for songs they supported
+\- User highlighting for songs they supported, clicked visuals, bracket filters \
+[VGMC 20 Voters](./src/vgmc20/bracket.html) \
+\- Click to highlight green or show links

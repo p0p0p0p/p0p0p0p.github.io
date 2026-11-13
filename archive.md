@@ -506,7 +506,7 @@ Chrono Cross - Scars of Time 9-7 Undertale - Megalovania
 ### 2026
 🏆 [TBD](https://gamefaqs.gamespot.com/boards/8-gamefaqs-contests?search=vgmc)
 
-🍀 [2ch 18th "Game Music Best 100"](https://w.atwiki.jp/gamemusicbest100/pages/11581.html) \
+🍀 [2ch 19th "Game Music Best 100"](https://w.atwiki.jp/gamemusicbest100/pages/11581.html) \
 1\. Pokemon Legends: Z-A - Battle! (Jacinthe) (75 votes, 167.5 points) \
 2\. Pokemon Mystery Dungeon: Explorers of Time/Darkness - Dialga's Fight to the Finish! (40 votes, 91 points) \
 3\. Urban Myth Dissolution Center - KIKIKAITAI (42 votes, 90 points)

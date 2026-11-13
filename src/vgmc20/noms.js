@@ -242,7 +242,7 @@ function renderGraph() {
           document.getElementById('l' + link.id).attr('visibility', 'hidden');
         });
       } else if (specialSelected === "highlight") {
-        node_child = graphics.getNodeUI(node.id).children[1]// Gets the second call to ui.append
+        node_child = graphics.getNodeUI(node.id).children[1] // Gets the second call to ui.append
         node_child.attr('r', 4);
         node_child.attr('fill', 'chartreuse');
       }
